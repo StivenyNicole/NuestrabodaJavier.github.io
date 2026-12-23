@@ -6,8 +6,8 @@ window.INVITACION_CONFIG = {
   },
   "evento": {
     "fechaCuentaRegresiva": "2026-12-26T16:00:00",
-    "lugar": "Finca las Vegas",
-    "mapaUrl": "https://maps.app.goo.gl/KEqfQ2JUnqxQKRkV9",
+    "lugar": "Hacienda tres milagros",
+    "mapaUrl": "https://maps.app.goo.gl/eXBogA2fKM7XV3Nn8",
     "estacionamiento": "Estacionamiento incluido"
   },
   "postBoda": {
